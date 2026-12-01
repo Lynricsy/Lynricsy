@@ -59,14 +59,14 @@
 <!--START:ledger-->
 | 仓库 | 语言 | Stars | Forks | 最近推送 | 一句话 |
 |:--|:--|--:|--:|:--|:--|
-| [HyperADRules](https://github.com/Lynricsy/HyperADRules) | Python | 288 | 10 | 2026-11-30 | HyperADRules — 下一代广告/恶意域名规则聚合；多… |
-| [OneSSH](https://github.com/Lynricsy/OneSSH) | Go | 187 | 33 | 2026-11-29 | 面向 AI Agent 的集中式 SSH 网关，提供 MCP … |
+| [HyperADRules](https://github.com/Lynricsy/HyperADRules) | Python | 288 | 10 | 2026-12-01 | HyperADRules — 下一代广告/恶意域名规则聚合；多… |
+| [OneSSH](https://github.com/Lynricsy/OneSSH) | Go | 188 | 33 | 2026-11-30 | 面向 AI Agent 的集中式 SSH 网关，提供 MCP … |
 | [MyOI](https://github.com/Lynricsy/MyOI) | C++ | 112 | 0 | 2021-09-02 | My OI Code for OI learners. |
 | [HyperSkills](https://github.com/Lynricsy/HyperSkills) | Python | 27 | 0 | 2026-11-30 | 整合型 Agent Skill 集合：一个技术生态或一类任务 … |
 | [Ollama2OpenAI](https://github.com/Lynricsy/Ollama2OpenAI) | HTML | 26 | 5 | 2025-06-20 | Convert Ollama format requests … |
+| [Oryn](https://github.com/Lynricsy/Oryn) | Go | 18 | 3 | 2026-12-01 | — |
 | [AC-Updater](https://github.com/Lynricsy/AC-Updater) | Python | 5 | 0 | 2021-01-14 | A Data Updater For Arknights-Ch… |
 | [AgentLogs](https://github.com/Lynricsy/AgentLogs) | JavaScript | 4 | 0 | 2026-08-10 | 一个简单的AI记录和查找工作日志的MCP工具 |
-| [Arianna](https://github.com/Lynricsy/Arianna) | Python | 4 | 1 | 2024-10-17 | GalGame. Redifined with GenAI. |
 <!--END:ledger-->
 
 ### 最近动态
@@ -78,9 +78,9 @@
 
 **🚀 最近发布**
 
+- **[HyperADRules](https://github.com/Lynricsy/HyperADRules)** [`snapshot-20261201`](https://github.com/Lynricsy/HyperADRules/releases/tag/snapshot-20261201) — 2026-12-01 · 46 artifacts
+- **[Oryn](https://github.com/Lynricsy/Oryn)** [`v0.1.2`](https://github.com/Lynricsy/Oryn/releases/tag/v0.1.2) — 2026-11-30 · 29 artifacts
 - **[AdRulesUltra](https://github.com/Lynricsy/AdRulesUltra)** [`snapshot-20261130`](https://github.com/Lynricsy/AdRulesUltra/releases/tag/snapshot-20261130) — 2026-11-30 · 46 artifacts
-- **[HyperADRules](https://github.com/Lynricsy/HyperADRules)** [`snapshot-20261130`](https://github.com/Lynricsy/HyperADRules/releases/tag/snapshot-20261130) — 2026-11-30 · 46 artifacts
-- **[Oryn](https://github.com/Lynricsy/Oryn)** [`desktop-updater`](https://github.com/Lynricsy/Oryn/releases/tag/desktop-updater) — 2026-11-28 · 1 artifacts
 - **[oryn-core](https://github.com/Lynricsy/oryn-core)** [`oryn-v19.2.0-5`](https://github.com/Lynricsy/oryn-core/releases/tag/oryn-v19.2.0-5) — 2026-11-27 · 5 artifacts
 - **[OneSSH](https://github.com/Lynricsy/OneSSH)** [`v0.1.22`](https://github.com/Lynricsy/OneSSH/releases/tag/v0.1.22) — 2026-11-26 · 9 artifacts
 
@@ -89,11 +89,11 @@
 
 **⚡ 最近推进**
 
-- **[Oryn](https://github.com/Lynricsy/Oryn)** — 2026-11-30 · Go
+- **[Oryn](https://github.com/Lynricsy/Oryn)** — 2026-12-01 · Go
+- **[ThoTieBash](https://github.com/Lynricsy/ThoTieBash)** — 2026-12-01 · Python
+- **[HyperADRules](https://github.com/Lynricsy/HyperADRules)** — 2026-12-01 · Python
+- **[OneSSH](https://github.com/Lynricsy/OneSSH)** — 2026-11-30 · Go
 - **[HyperSkills](https://github.com/Lynricsy/HyperSkills)** — 2026-11-30 · Python
-- **[AdRulesUltra](https://github.com/Lynricsy/AdRulesUltra)** — 2026-11-30 · Python
-- **[HyperADRules](https://github.com/Lynricsy/HyperADRules)** — 2026-11-30 · Python
-- **[OneSSH](https://github.com/Lynricsy/OneSSH)** — 2026-11-29 · Go
 
 </td>
 </tr>
@@ -122,7 +122,7 @@
 </picture>
 
 <!--START:stamp-->
-`最后同步 2026-11-30 · 85 repos · 673 stars · 12,720 contributions/12m`
+`最后同步 2026-12-01 · 85 repos · 692 stars · 12,747 contributions/12m`
 <!--END:stamp-->
 
 </div>
