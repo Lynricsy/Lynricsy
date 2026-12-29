@@ -44,13 +44,13 @@
   <rect x="14" y="14" width="3" height="14" rx="1.5" fill="url(#edge)"/>
   <text class="t title" x="26" y="25">contribution rhythm</text>
   <text class="f cap mono" x="414" y="25" text-anchor="end">53w</text>
-  <text class="t kpi mono" x="26" y="72">17,872</text>
+  <text class="t kpi mono" x="26" y="72">18,129</text>
   <text class="f cap mono" x="26" y="87">CONTRIBUTIONS</text>
-  <text class="t kpi mono" x="126" y="72">260</text>
+  <text class="t kpi mono" x="126" y="72">261</text>
   <text class="f cap mono" x="126" y="87">ACTIVE DAYS</text>
-  <text class="t kpi mono" x="226" y="72">759</text>
+  <text class="t kpi mono" x="226" y="72">764</text>
   <text class="f cap mono" x="226" y="87">PEAK DAY</text>
-  <text class="t kpi mono" x="326" y="72">48d</text>
+  <text class="t kpi mono" x="326" y="72">49d</text>
   <text class="f cap mono" x="326" y="87">BEST RUN</text>
   <text class="f cap mono" x="26" y="108">WEEKLY VOLUME · TRAILING 53 WEEKS</text>
   <rect class="rise" x="26.0" y="192.5" width="5.5" height="1.5" rx="1.2" fill="url(#fade)" style="animation-delay:0ms"/>
@@ -61,16 +61,16 @@
   <rect class="rise" x="61.7" y="190.4" width="5.5" height="3.6" rx="1.2" fill="url(#fade)" style="animation-delay:70ms"/>
   <rect class="rise" x="68.8" y="189.7" width="5.5" height="4.3" rx="1.2" fill="url(#fade)" style="animation-delay:84ms"/>
   <rect class="rise" x="75.9" y="192.5" width="5.5" height="1.5" rx="1.2" fill="url(#fade)" style="animation-delay:98ms"/>
-  <rect class="rise" x="83.1" y="192.1" width="5.5" height="1.9" rx="1.2" fill="url(#fade)" style="animation-delay:112ms"/>
-  <rect class="rise" x="90.2" y="191.8" width="5.5" height="2.2" rx="1.2" fill="url(#fade)" style="animation-delay:126ms"/>
+  <rect class="rise" x="83.1" y="192.2" width="5.5" height="1.8" rx="1.2" fill="url(#fade)" style="animation-delay:112ms"/>
+  <rect class="rise" x="90.2" y="191.9" width="5.5" height="2.1" rx="1.2" fill="url(#fade)" style="animation-delay:126ms"/>
   <rect class="rise" x="97.3" y="172.5" width="5.5" height="21.5" rx="1.2" fill="url(#fade)" style="animation-delay:140ms"/>
-  <rect class="rise" x="104.5" y="169.6" width="5.5" height="24.4" rx="1.2" fill="url(#fade)" style="animation-delay:154ms"/>
-  <rect class="rise" x="111.6" y="166.9" width="5.5" height="27.1" rx="1.2" fill="url(#fade)" style="animation-delay:168ms"/>
-  <rect class="rise" x="118.7" y="177.0" width="5.5" height="17.0" rx="1.2" fill="url(#fade)" style="animation-delay:182ms"/>
+  <rect class="rise" x="104.5" y="169.7" width="5.5" height="24.3" rx="1.2" fill="url(#fade)" style="animation-delay:154ms"/>
+  <rect class="rise" x="111.6" y="167.0" width="5.5" height="27.0" rx="1.2" fill="url(#fade)" style="animation-delay:168ms"/>
+  <rect class="rise" x="118.7" y="177.1" width="5.5" height="16.9" rx="1.2" fill="url(#fade)" style="animation-delay:182ms"/>
   <rect class="rise" x="125.8" y="180.0" width="5.5" height="14.0" rx="1.2" fill="url(#fade)" style="animation-delay:196ms"/>
   <rect class="rise" x="133.0" y="192.5" width="5.5" height="1.5" rx="1.2" fill="url(#fade)" style="animation-delay:210ms"/>
   <rect class="rise" x="140.1" y="192.5" width="5.5" height="1.5" rx="1.2" fill="url(#fade)" style="animation-delay:224ms"/>
-  <rect class="rise" x="147.2" y="186.0" width="5.5" height="8.0" rx="1.2" fill="url(#fade)" style="animation-delay:238ms"/>
+  <rect class="rise" x="147.2" y="186.1" width="5.5" height="7.9" rx="1.2" fill="url(#fade)" style="animation-delay:238ms"/>
   <rect class="rise" x="154.4" y="192.5" width="5.5" height="1.5" rx="1.2" fill="url(#fade)" style="animation-delay:252ms"/>
   <rect class="rise" x="161.5" y="192.5" width="5.5" height="1.5" rx="1.2" fill="url(#fade)" style="animation-delay:266ms"/>
   <rect class="rise" x="168.6" y="192.5" width="5.5" height="1.5" rx="1.2" fill="url(#fade)" style="animation-delay:280ms"/>
@@ -85,7 +85,7 @@
   <rect class="rise" x="232.8" y="192.5" width="5.5" height="1.5" rx="1.2" fill="url(#fade)" style="animation-delay:406ms"/>
   <rect class="rise" x="240.0" y="191.3" width="5.5" height="2.7" rx="1.2" fill="url(#fade)" style="animation-delay:420ms"/>
   <rect class="rise" x="247.1" y="192.5" width="5.5" height="1.5" rx="1.2" fill="url(#fade)" style="animation-delay:434ms"/>
-  <rect class="rise" x="254.2" y="188.6" width="5.5" height="5.4" rx="1.2" fill="url(#fade)" style="animation-delay:448ms"/>
+  <rect class="rise" x="254.2" y="188.7" width="5.5" height="5.3" rx="1.2" fill="url(#fade)" style="animation-delay:448ms"/>
   <rect class="rise" x="261.4" y="191.5" width="5.5" height="2.5" rx="1.2" fill="url(#fade)" style="animation-delay:462ms"/>
   <rect class="rise" x="268.5" y="188.7" width="5.5" height="5.3" rx="1.2" fill="url(#fade)" style="animation-delay:476ms"/>
   <rect class="rise" x="275.6" y="191.0" width="5.5" height="3.0" rx="1.2" fill="url(#fade)" style="animation-delay:490ms"/>
@@ -94,22 +94,22 @@
   <rect class="rise" x="297.0" y="192.5" width="5.5" height="1.5" rx="1.2" fill="url(#fade)" style="animation-delay:532ms"/>
   <rect class="rise" x="304.2" y="189.9" width="5.5" height="4.1" rx="1.2" fill="url(#fade)" style="animation-delay:546ms"/>
   <rect class="rise" x="311.3" y="192.5" width="5.5" height="1.5" rx="1.2" fill="url(#fade)" style="animation-delay:560ms"/>
-  <rect class="rise" x="318.4" y="181.3" width="5.5" height="12.7" rx="1.2" fill="url(#fade)" style="animation-delay:574ms"/>
-  <rect class="rise" x="325.5" y="184.5" width="5.5" height="9.5" rx="1.2" fill="url(#fade)" style="animation-delay:588ms"/>
+  <rect class="rise" x="318.4" y="181.4" width="5.5" height="12.6" rx="1.2" fill="url(#fade)" style="animation-delay:574ms"/>
+  <rect class="rise" x="325.5" y="184.6" width="5.5" height="9.4" rx="1.2" fill="url(#fade)" style="animation-delay:588ms"/>
   <rect class="rise" x="332.7" y="192.5" width="5.5" height="1.5" rx="1.2" fill="url(#fade)" style="animation-delay:602ms"/>
   <rect class="rise" x="339.8" y="187.3" width="5.5" height="6.7" rx="1.2" fill="url(#fade)" style="animation-delay:616ms"/>
   <rect class="rise" x="346.9" y="187.3" width="5.5" height="6.7" rx="1.2" fill="url(#fade)" style="animation-delay:630ms"/>
-  <rect class="rise" x="354.1" y="172.0" width="5.5" height="22.0" rx="1.2" fill="url(#fade)" style="animation-delay:644ms"/>
-  <rect class="rise" x="361.2" y="167.4" width="5.5" height="26.6" rx="1.2" fill="url(#fade)" style="animation-delay:658ms"/>
-  <rect class="rise" x="368.3" y="174.7" width="5.5" height="19.3" rx="1.2" fill="url(#fade)" style="animation-delay:672ms"/>
-  <rect class="rise" x="375.5" y="174.1" width="5.5" height="19.9" rx="1.2" fill="url(#fade)" style="animation-delay:686ms"/>
+  <rect class="rise" x="354.1" y="172.1" width="5.5" height="21.9" rx="1.2" fill="url(#fade)" style="animation-delay:644ms"/>
+  <rect class="rise" x="361.2" y="167.5" width="5.5" height="26.5" rx="1.2" fill="url(#fade)" style="animation-delay:658ms"/>
+  <rect class="rise" x="368.3" y="174.8" width="5.5" height="19.2" rx="1.2" fill="url(#fade)" style="animation-delay:672ms"/>
+  <rect class="rise" x="375.5" y="174.2" width="5.5" height="19.8" rx="1.2" fill="url(#fade)" style="animation-delay:686ms"/>
   <rect class="rise" x="382.6" y="173.2" width="5.5" height="20.8" rx="1.2" fill="url(#fade)" style="animation-delay:700ms"/>
   <rect class="rise" x="389.7" y="120.0" width="5.5" height="74.0" rx="1.2" fill="url(#fade)" style="animation-delay:714ms"/>
-  <rect class="rise" x="396.9" y="180.5" width="5.5" height="13.5" rx="1.2" fill="url(#fade)" style="animation-delay:728ms"/>
+  <rect class="rise" x="396.9" y="175.0" width="5.5" height="19.0" rx="1.2" fill="url(#fade)" style="animation-delay:728ms"/>
   <line x1="26" y1="195" x2="404" y2="195" stroke="#e7dcdb" stroke-width="1"/>
   <text class="f cap mono" x="26.0" y="211">2025-12</text>
   <text class="f cap mono" x="118.7" y="211">2026-03</text>
   <text class="f cap mono" x="211.4" y="211">2026-06</text>
   <text class="f cap mono" x="304.2" y="211">2026-09</text>
-  <text class="f cap mono" x="26" y="238">AVG 337 / WEEK · PEAK 3,232 IN ONE WEEK</text>
+  <text class="f cap mono" x="26" y="238">AVG 342 / WEEK · PEAK 3,245 IN ONE WEEK</text>
 </svg>
