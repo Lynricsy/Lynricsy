@@ -44,13 +44,13 @@
   <rect x="14" y="14" width="3" height="14" rx="1.5" fill="url(#edge)"/>
   <text class="t title" x="26" y="25">contribution rhythm</text>
   <text class="f cap mono" x="414" y="25" text-anchor="end">53w</text>
-  <text class="t kpi mono" x="26" y="72">18,314</text>
+  <text class="t kpi mono" x="26" y="72">18,409</text>
   <text class="f cap mono" x="26" y="87">CONTRIBUTIONS</text>
-  <text class="t kpi mono" x="126" y="72">262</text>
+  <text class="t kpi mono" x="126" y="72">263</text>
   <text class="f cap mono" x="126" y="87">ACTIVE DAYS</text>
   <text class="t kpi mono" x="226" y="72">764</text>
   <text class="f cap mono" x="226" y="87">PEAK DAY</text>
-  <text class="t kpi mono" x="326" y="72">50d</text>
+  <text class="t kpi mono" x="326" y="72">51d</text>
   <text class="f cap mono" x="326" y="87">BEST RUN</text>
   <text class="f cap mono" x="26" y="108">WEEKLY VOLUME · TRAILING 53 WEEKS</text>
   <rect class="rise" x="26.0" y="192.5" width="5.5" height="1.5" rx="1.2" fill="url(#fade)" style="animation-delay:0ms"/>
@@ -105,11 +105,11 @@
   <rect class="rise" x="375.5" y="174.2" width="5.5" height="19.8" rx="1.2" fill="url(#fade)" style="animation-delay:686ms"/>
   <rect class="rise" x="382.6" y="173.2" width="5.5" height="20.8" rx="1.2" fill="url(#fade)" style="animation-delay:700ms"/>
   <rect class="rise" x="389.7" y="120.0" width="5.5" height="74.0" rx="1.2" fill="url(#fade)" style="animation-delay:714ms"/>
-  <rect class="rise" x="396.9" y="170.8" width="5.5" height="23.2" rx="1.2" fill="url(#fade)" style="animation-delay:728ms"/>
+  <rect class="rise" x="396.9" y="168.6" width="5.5" height="25.4" rx="1.2" fill="url(#fade)" style="animation-delay:728ms"/>
   <line x1="26" y1="195" x2="404" y2="195" stroke="#242040" stroke-width="1"/>
   <text class="f cap mono" x="26.0" y="211">2025-12</text>
   <text class="f cap mono" x="118.7" y="211">2026-03</text>
   <text class="f cap mono" x="211.4" y="211">2026-06</text>
   <text class="f cap mono" x="304.2" y="211">2026-09</text>
-  <text class="f cap mono" x="26" y="238">AVG 346 / WEEK · PEAK 3,245 IN ONE WEEK</text>
+  <text class="f cap mono" x="26" y="238">AVG 347 / WEEK · PEAK 3,245 IN ONE WEEK</text>
 </svg>
