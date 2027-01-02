@@ -4,7 +4,7 @@
 ><source media="(min-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/overview-dark.svg"
 ><source media="(max-width: 1099px) and (prefers-color-scheme: dark)" srcset="assets/overview-compact-dark.svg"
 ><source media="(max-width: 1099px)" srcset="assets/overview-compact-light.svg"
-><img src="assets/overview-light.svg" width="100%" align="top" alt="泠音：2020 年以来 21,152 次贡献，近 30 天 5,510 次提交、95 次发布，共 787 个 star"
+><img src="assets/overview-light.svg" width="100%" align="top" alt="泠音：2020 年以来 21,154 次贡献，近 30 天 5,510 次提交、95 次发布，共 787 个 star"
 ></picture><a href="https://github.com/Lynricsy/HyperADRules"
 ><picture
 ><source media="(min-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/featured-1-dark.svg"
