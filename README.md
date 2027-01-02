@@ -1,128 +1,38 @@
-<table>
-<tr>
-<td width="50%">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/signal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/signal-light.svg">
-  <img src="assets/signal-dark.svg" alt="signal board — repos, stars, forks, followers, language spectrum" width="100%">
-</picture>
-</td>
-<td width="50%">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/rhythm-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/rhythm-light.svg">
-  <img src="assets/rhythm-dark.svg" alt="contribution rhythm — weekly volume over the trailing year" width="100%">
-</picture>
-</td>
-</tr>
-</table>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/constellation-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/constellation-light.svg">
-  <img src="assets/constellation-dark.svg" alt="repository constellation — every own repo by last push and stars" width="100%">
-</picture>
-</div>
-
-<table>
-<tr>
-<td width="50%">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cadence-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cadence-light.svg">
-  <img src="assets/cadence-dark.svg" alt="shipping cadence — tagged releases per month" width="100%">
-</picture>
-</td>
-<td width="50%">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/flagship-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/flagship-light.svg">
-  <img src="assets/flagship-dark.svg" alt="flagship build — latest release of the most-starred shipping repo" width="100%">
-</picture>
-</td>
-</tr>
-</table>
-
-<sub>语言光谱按**仓库主语言计数**而非代码字节数——字节数只说明谁提交了更大的生成物。星图纵轴是 star 的对数刻度，发布节奏用平方根刻度，否则每日快照的那个月会把其余月份压平。</sub>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img src="assets/divider-dark.svg" alt="" width="100%">
-</picture>
-</div>
-
-### 作品账本
-
-<!--START:ledger-->
-| 仓库 | 语言 | Stars | Forks | 最近推送 | 一句话 |
-|:--|:--|--:|--:|:--|:--|
-| [HyperADRules](https://github.com/Lynricsy/HyperADRules) | Python | 288 | 11 | 2027-01-02 | HyperADRules — 下一代广告/恶意域名规则聚合；多… |
-| [OneSSH](https://github.com/Lynricsy/OneSSH) | Go | 222 | 35 | 2027-01-01 | 面向 AI Agent 的集中式 SSH 网关，提供 MCP … |
-| [MyOI](https://github.com/Lynricsy/MyOI) | C++ | 112 | 0 | 2021-09-02 | My OI Code for OI learners. |
-| [Oryn](https://github.com/Lynricsy/Oryn) | Go | 76 | 8 | 2027-01-02 | — |
-| [HyperSkills](https://github.com/Lynricsy/HyperSkills) | Python | 29 | 1 | 2026-12-28 | 整合型 Agent Skill 集合：一个技术生态或一类任务 … |
-| [Ollama2OpenAI](https://github.com/Lynricsy/Ollama2OpenAI) | HTML | 26 | 5 | 2025-06-20 | Convert Ollama format requests … |
-| [AC-Updater](https://github.com/Lynricsy/AC-Updater) | Python | 5 | 0 | 2021-01-14 | A Data Updater For Arknights-Ch… |
-| [AgentLogs](https://github.com/Lynricsy/AgentLogs) | JavaScript | 4 | 0 | 2026-08-10 | 一个简单的AI记录和查找工作日志的MCP工具 |
-<!--END:ledger-->
-
-### 最近动态
-
-<!--START:launches-->
-<table>
-<tr>
-<td valign="top" width="50%">
-
-**🚀 最近发布**
-
-- **[AdRulesUltra](https://github.com/Lynricsy/AdRulesUltra)** [`snapshot-20270102`](https://github.com/Lynricsy/AdRulesUltra/releases/tag/snapshot-20270102) — 2027-01-02 · 46 artifacts
-- **[HyperADRules](https://github.com/Lynricsy/HyperADRules)** [`snapshot-20270102`](https://github.com/Lynricsy/HyperADRules/releases/tag/snapshot-20270102) — 2027-01-02 · 46 artifacts
-- **[OneSSH](https://github.com/Lynricsy/OneSSH)** [`v0.2.3`](https://github.com/Lynricsy/OneSSH/releases/tag/v0.2.3) — 2027-01-01 · 9 artifacts
-- **[Oryn](https://github.com/Lynricsy/Oryn)** [`v0.5.0`](https://github.com/Lynricsy/Oryn/releases/tag/v0.5.0) — 2026-12-29 · 30 artifacts
-- **[oryn-core](https://github.com/Lynricsy/oryn-core)** [`oryn-v19.8.15-1`](https://github.com/Lynricsy/oryn-core/releases/tag/oryn-v19.8.15-1) — 2026-12-28 · 7 artifacts
-
-</td>
-<td valign="top" width="50%">
-
-**⚡ 最近推进**
-
-- **[Oryn](https://github.com/Lynricsy/Oryn)** — 2027-01-02 · Go
-- **[WanxiangExtra](https://github.com/Lynricsy/WanxiangExtra)** — 2027-01-02 · Python
-- **[oryn-core](https://github.com/Lynricsy/oryn-core)** — 2027-01-02 · TypeScript
-- **[AdRulesUltra](https://github.com/Lynricsy/AdRulesUltra)** — 2027-01-02 · Python
-- **[HyperADRules](https://github.com/Lynricsy/HyperADRules)** — 2027-01-02 · Python
-
-</td>
-</tr>
-</table>
-<!--END:launches-->
-
-<details>
-<summary>更多统计（语言与时段分布，第三方服务）</summary>
-
-<div align="center">
-<img alt="repos per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Lynricsy&theme=github_dark" width="49%">
-<img alt="productive time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Lynricsy&theme=github_dark&utcOffset=8" width="49%">
-
-</div>
-
-<sub>这两张来自第三方服务，会有缓存延迟；上面的自产卡片才是权威数据。</sub>
-
-</details>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-  <img src="assets/footer-dark.svg" alt="" width="100%">
-</picture>
-
-<!--START:stamp-->
-`最后同步 2027-01-02 · 87 repos · 788 stars · 19,084 contributions/12m`
-<!--END:stamp-->
-
-</div>
+<!-- 下面整块由 scripts/build-profile.mjs 每天生成，手写内容请放在标记之外 -->
+<!--START:profile-->
+<p><picture
+><source media="(min-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/overview-dark.svg"
+><source media="(max-width: 1099px) and (prefers-color-scheme: dark)" srcset="assets/overview-compact-dark.svg"
+><source media="(max-width: 1099px)" srcset="assets/overview-compact-light.svg"
+><img src="assets/overview-light.svg" width="100%" align="top" alt="泠音：2020 年以来 21,152 次贡献，近 30 天 5,510 次提交、95 次发布，共 787 个 star"
+></picture><a href="https://github.com/Lynricsy/HyperADRules"
+><picture
+><source media="(min-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/featured-1-dark.svg"
+><source media="(max-width: 1099px) and (prefers-color-scheme: dark)" srcset="assets/featured-1-compact-dark.svg"
+><source media="(max-width: 1099px)" srcset="assets/featured-1-compact-light.svg"
+><img src="assets/featured-1-light.svg" width="50%" align="top" alt="HyperADRules：下一代广告/恶意域名规则聚合；多上游合并，输出 mihomo MRS / sing-box SRS / Clash 等格式（288 个 star）"
+></picture></a><a href="https://github.com/Lynricsy/OneSSH"
+><picture
+><source media="(min-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/featured-2-dark.svg"
+><source media="(max-width: 1099px) and (prefers-color-scheme: dark)" srcset="assets/featured-2-compact-dark.svg"
+><source media="(max-width: 1099px)" srcset="assets/featured-2-compact-light.svg"
+><img src="assets/featured-2-light.svg" width="50%" align="top" alt="OneSSH：面向 AI Agent 的集中式 SSH 网关，提供 MCP 接入、凭据托管、细粒度授权与全程审计。（222 个 star）"
+></picture></a><a href="https://github.com/Lynricsy/Oryn"
+><picture
+><source media="(min-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/featured-3-dark.svg"
+><source media="(max-width: 1099px) and (prefers-color-scheme: dark)" srcset="assets/featured-3-compact-dark.svg"
+><source media="(max-width: 1099px)" srcset="assets/featured-3-compact-light.svg"
+><img src="assets/featured-3-light.svg" width="50%" align="top" alt="Oryn：自托管的 Coding Agent 工作台。（76 个 star）"
+></picture></a><a href="https://github.com/Lynricsy/HyperSkills"
+><picture
+><source media="(min-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/featured-4-dark.svg"
+><source media="(max-width: 1099px) and (prefers-color-scheme: dark)" srcset="assets/featured-4-compact-dark.svg"
+><source media="(max-width: 1099px)" srcset="assets/featured-4-compact-light.svg"
+><img src="assets/featured-4-light.svg" width="50%" align="top" alt="HyperSkills：整合型 Agent Skill 集合：一个技术生态或一类任务 = 一个 skill，581 条上游精编重写合成，仓库型来源固定 commit。（29 个 star）"
+></picture></a><picture
+><source media="(min-width: 1100px) and (prefers-color-scheme: dark)" srcset="assets/details-dark.svg"
+><source media="(max-width: 1099px) and (prefers-color-scheme: dark)" srcset="assets/details-compact-dark.svg"
+><source media="(max-width: 1099px)" srcset="assets/details-compact-light.svg"
+><img src="assets/details-light.svg" width="100%" align="top" alt="近一年 38 个仓库有提交，共 86 个公开仓库；提交最多的语言是 Go、TypeScript、Python"
+></picture></p>
+<!--END:profile-->
