@@ -1,6 +1,6 @@
 name: profile
 
-# 每天重建主页的数据卡与动态区块。
+# 每天重新抓取数据，重画主页的用量页。
 # 只在产物真的变了时才提交，避免机器人 commit 刷满贡献图。
 on:
   schedule:
@@ -9,7 +9,8 @@ on:
   push:
     branches: [master]
     paths:
-      - scripts/build-profile.mjs
+      - scripts/**
+      - package-lock.json
       - .github/workflows/profile.yml
 
 permissions:
@@ -27,12 +28,15 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "24"
+          cache: npm
 
-      - name: 生成卡片与 README 区块
+      - run: npm ci
+
+      - name: 生成图片与 README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/build-profile.mjs
+        run: npm run build
 
       - name: 有变更才提交
         run: |
@@ -45,5 +49,5 @@ jobs:
           # 刻意不写 local git config：只在这一条命令上附加身份。
           git -c user.name="github-actions[bot]" \
               -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
-              commit -m "chore(profile): 🤖 refresh signal cards and activity blocks"
+              commit -m "chore(profile): 🤖 refresh usage page"
           git push

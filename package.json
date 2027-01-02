@@ -1,0 +1,17 @@
+{
+  "name": "lynricsy-profile",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build-profile.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cactus-classical-serif": "^6.0.1",
+    "@fontsource/geist": "^6.0.2",
+    "@fontsource/noto-sans-sc": "^6.0.2",
+    "fontkit": "^3.1.1"
+  }
+}
